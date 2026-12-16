@@ -31,3 +31,28 @@ h1{
 .card button:hover{
     background-color: burlywood;
 }
+.navbar {
+    background-color: #222831;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    padding: 10px;
+}
+
+
+.navbar a:hover {
+    background-color: #00ADB5;
+    color: white;
+    border-radius: 5px;
+}
